@@ -1,0 +1,16 @@
+name: apiverve_vindecoder
+description: "VIN Decoder turns a 17-character Vehicle Identification Number into the vehicle it identifies. Returns make, model, year, trim, body class and manufacturer, plus engine specifications, plant of manufacture, and the safety equipment fitted to that specific build. Optionally adds every safety recall issued for that vehicle and its NHTSA 5-star crash-test rating."
+version: 1.2.7
+homepage: https://apiverve.com/marketplace/vindecoder?utm_source=dart&utm_medium=referral&utm_content=homepage
+repository: https://github.com/apiverve/vindecoder-api/tree/main/dart
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  http: ^1.1.0
+  http_parser: ^4.0.0
+
+dev_dependencies:
+  lints: ^3.0.0
+  test: ^1.24.0
