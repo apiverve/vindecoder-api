@@ -67,7 +67,7 @@ namespace APIVerve.API.VINDecoder
         /// <summary>Validation rules for parameters</summary>
         private static readonly Dictionary<string, ValidationRule> _validationRules = new Dictionary<string, ValidationRule>
         {
-            { "vin", new ValidationRule { Type = "string", Required = true, MinLength = 1, MaxLength = 17 } },
+            { "vin", new ValidationRule { Type = "string", Required = true, MinLength = 1, MaxLength = 25 } },
             { "recalls", new ValidationRule { Type = "boolean", Required = false } },
             { "safetyRating", new ValidationRule { Type = "boolean", Required = false } },
             { "fuelEconomy", new ValidationRule { Type = "boolean", Required = false } }
