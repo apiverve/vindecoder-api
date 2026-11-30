@@ -24,7 +24,7 @@ class ValidationError(VindecoderAPIClientError):
 class VindecoderAPIClient:
     # Validation rules for parameters (generated from schema)
     VALIDATION_RULES = {
-        "vin": {"type": "string", "required": True, "minLength": 1, "maxLength": 17},
+        "vin": {"type": "string", "required": True, "minLength": 1, "maxLength": 25},
         "recalls": {"type": "boolean", "required": False},
         "safetyRating": {"type": "boolean", "required": False},
         "fuelEconomy": {"type": "boolean", "required": False}
