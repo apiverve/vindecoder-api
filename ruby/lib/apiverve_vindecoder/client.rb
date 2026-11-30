@@ -19,7 +19,7 @@ module APIVerve
       DEFAULT_TIMEOUT = 30
 
       # Validation rules for parameters
-      VALIDATION_RULES = { 'vin' => { type: 'string', required: true, min_length: 1, max_length: 17 }, 'recalls' => { type: 'boolean', required: false }, 'safetyRating' => { type: 'boolean', required: false }, 'fuelEconomy' => { type: 'boolean', required: false } }
+      VALIDATION_RULES = { 'vin' => { type: 'string', required: true, min_length: 1, max_length: 25 }, 'recalls' => { type: 'boolean', required: false }, 'safetyRating' => { type: 'boolean', required: false }, 'fuelEconomy' => { type: 'boolean', required: false } }
 
       # Format validation patterns
       FORMAT_PATTERNS = {
