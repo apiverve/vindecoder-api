@@ -34,7 +34,7 @@ class Client
      * Validation rules for parameters
      */
     private const VALIDATION_RULES = [
-        'vin' => ['type' => 'string', 'required' => true, 'minLength' => 1, 'maxLength' => 17],
+        'vin' => ['type' => 'string', 'required' => true, 'minLength' => 1, 'maxLength' => 25],
         'recalls' => ['type' => 'boolean', 'required' => false],
         'safetyRating' => ['type' => 'boolean', 'required' => false],
         'fuelEconomy' => ['type' => 'boolean', 'required' => false]
